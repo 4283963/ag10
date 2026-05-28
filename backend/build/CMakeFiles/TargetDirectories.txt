@@ -1,0 +1,3 @@
+/Users/kl/Documents/trae_projects1/ag10/backend/build/CMakeFiles/carwasher_fft_server.dir
+/Users/kl/Documents/trae_projects1/ag10/backend/build/CMakeFiles/edit_cache.dir
+/Users/kl/Documents/trae_projects1/ag10/backend/build/CMakeFiles/rebuild_cache.dir
